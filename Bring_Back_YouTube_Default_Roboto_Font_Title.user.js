@@ -1,7 +1,7 @@
 // ==UserScript==
 // @name        Bring Back YouTube Default Roboto Font Title
 // @author      pootz10
-// @namespace   pootz10
+// @namespace   https://github.com/pootz10?tab=repositories
 // @description Reverts the ugly new "YouTube Marquee" font back to the original Roboto.
 // @match       https://www.youtube.com/*
 // @version     1.1
