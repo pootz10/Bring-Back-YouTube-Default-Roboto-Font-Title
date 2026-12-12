@@ -1,9 +1,19 @@
-Description: Reverts the ugly new "YouTube Marquee" font back to the original Roboto
+// ==UserScript==
+// @name        Bring Back YouTube Default Roboto Font Title
+// @author      pootz10
+// @description Reverts the ugly new "YouTube Marquee" font back to the original Roboto.
+// @match       https://www.youtube.com/*
+// @version     1.1
+// @history     v1.1 - For channel titles, I used just h1 instead of specifying h1 classes. Also added h2, which appears in fullscreen video.
+// @license     GNU
+// @updateURL   https://github.com/pootz10/Bring-Back-YouTube-Default-Roboto-Font-Title/raw/master/Bring_Back_YouTube_Default_Roboto_Font_Title.user.js
+// @downloadURL https://github.com/pootz10/Bring-Back-YouTube-Default-Roboto-Font-Title/raw/master/Bring_Back_YouTube_Default_Roboto_Font_Title.user.js
+// @grant       GM_addStyle
+// ==/UserScript==
 
-Extension link:
-https://www.tampermonkey.net/
-
-1. click on the file Bring_Back_YouTube_Default_Roboto_Font_Title.user.js
-2. click on raw and your browser extension should ask to install it.
-
-https://openuserjs.org/about/Userscript-Beginners-HOWTO
+GM_addStyle(`
+   h1, h2, #video-title {
+     font-family: Roboto, Arial, sans-serif !important;
+     font-variation-settings: normal !important;
+    }
+`);
